@@ -1,0 +1,23 @@
+{
+  "name": "China · GACC trade",
+  "hosts": [
+    "english.customs.gov.cn"
+  ],
+  "credentials": [],
+  "steps": [
+    {
+      "name": "cn_gacc_trade",
+      "args": [],
+      "env": {},
+      "credentials": [],
+      "outputs": {
+        "datasets": [
+          "CN_GACC_TRADE_BY_COMMODITY.csv",
+          "CN_GACC_TRADE_BY_COUNTRY.csv"
+        ],
+        "assets": []
+      },
+      "required": []
+    }
+  ]
+}
